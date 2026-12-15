@@ -168,4 +168,4 @@ Issues und Pull Requests sind willkommen. Wer den Skill erweitert: Änderungen a
 
 ## Lizenz
 
-[MIT](LICENSE) · © 2026 Mark Zimmermann
+Privates Forschungs- und Schulungsprojekt. Der Skill steht unter der [MIT-Lizenz](LICENSE). © 2026 Mark Zimmermann.
